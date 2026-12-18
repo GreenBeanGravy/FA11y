@@ -1,4 +1,7 @@
-# FA11y — Fortnite Accessibility Tool for the Blind and Visually Impaired
+# FA11y - Fortnite Accessibility Tool for the Blind and Visually Impaired
+
+# FA11y v2 is coming! 
+FA11y v2 is currently being beta tested in our Discord server, with the public beta coming soon! This new and improved version comes with countless new features and is substantially more reliable. Be on the lookout for an announcement video and trailers on my [YouTube channel](https://www.youtube.com/@greenbeangravy). This version isn't going to be updated anymore, though some features will continue to work. The source for this project will remain available, but the source for v2 will be closed.
 
 ## FA11y is NOT a mod
 
